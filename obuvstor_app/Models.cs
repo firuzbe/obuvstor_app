@@ -12,6 +12,7 @@ namespace ObuviCompany
     {
         public int Id { get; set; }
         public string UserName { get; set; }
+        public string Login { get; set; }
         public string Password { get; set; }
         public string Role { get; set; }
         public string FullName { get; set; }
@@ -134,27 +135,30 @@ namespace ObuviCompany
     {
         private DatabaseContext db = new DatabaseContext();
 
+        // Аутентификация пользователя
         public User Authenticate(string login, string password)
         {
             User user = null;
             using (NpgsqlConnection conn = db.GetConnection())
             {
                 conn.Open();
-                using (NpgsqlCommand cmd = new NpgsqlCommand("SELECT id, login, password, role, fullname FROM users WHERE login=@login AND password=@pass", conn))
+                using (NpgsqlCommand cmd = new NpgsqlCommand(
+                    "SELECT id, login, password, role, fullname FROM users WHERE login=@login AND password=@pass", conn))
                 {
                     cmd.Parameters.AddWithValue("@login", login);
                     cmd.Parameters.AddWithValue("@pass", password);
+
                     using (NpgsqlDataReader reader = cmd.ExecuteReader())
                     {
                         if (reader.Read())
                         {
                             user = new User
                             {
-                                Id = Convert.ToInt32(reader["id"]),
-                                UserName = reader["login"].ToString(),
-                                Password = reader["password"].ToString(),
-                                Role = reader["role"].ToString(),
-                                FullName = reader["fullname"].ToString()
+                                Id = reader["id"] != DBNull.Value ? Convert.ToInt32(reader["id"]) : 0,
+                                Login = reader["login"] != DBNull.Value ? reader["login"].ToString() : "",
+                                Password = reader["password"] != DBNull.Value ? reader["password"].ToString() : "",
+                                Role = reader["role"] != DBNull.Value ? reader["role"].ToString() : "",
+                                FullName = reader["fullname"] != DBNull.Value ? reader["fullname"].ToString() : ""
                             };
                         }
                     }
@@ -163,25 +167,34 @@ namespace ObuviCompany
             return user;
         }
 
+        // Получение всех пользователей
         public List<User> GetAllUsers()
         {
             var list = new List<User>();
             using (NpgsqlConnection conn = db.GetConnection())
             {
                 conn.Open();
-                using (NpgsqlCommand cmd = new NpgsqlCommand("SELECT id, login, role, fullname FROM users", conn))
+                using (NpgsqlCommand cmd = new NpgsqlCommand(
+                    "SELECT id, login, role, fullname FROM users", conn))
                 {
                     using (NpgsqlDataReader reader = cmd.ExecuteReader())
                     {
                         while (reader.Read())
                         {
-                            list.Add(new User
+                            try
                             {
-                                Id = Convert.ToInt32(reader["id"]),
-                                UserName = reader["login"].ToString(),
-                                Role = reader["role"].ToString(),
-                                FullName = reader["fullname"].ToString()
-                            });
+                                list.Add(new User
+                                {
+                                    Id = reader["id"] != DBNull.Value ? Convert.ToInt32(reader["id"]) : 0,
+                                    Login = reader["login"] != DBNull.Value ? reader["login"].ToString() : "",
+                                    Role = reader["role"] != DBNull.Value ? reader["role"].ToString() : "",
+                                    FullName = reader["fullname"] != DBNull.Value ? reader["fullname"].ToString() : ""
+                                });
+                            }
+                            catch (Exception ex)
+                            {
+                                MessageBox.Show($"Ошибка при чтении пользователя: {ex.Message}");
+                            }
                         }
                     }
                 }
@@ -194,12 +207,13 @@ namespace ObuviCompany
             using (NpgsqlConnection conn = db.GetConnection())
             {
                 conn.Open();
-                using (NpgsqlCommand cmd = new NpgsqlCommand("INSERT INTO users (login,password,role,fullname) VALUES (@login,@pass,@role,@fullname)", conn))
+                using (NpgsqlCommand cmd = new NpgsqlCommand(
+                    "INSERT INTO users (login,password,role,fullname) VALUES (@login,@pass,@role,@fullname)", conn))
                 {
-                    cmd.Parameters.AddWithValue("@login", user.UserName);
-                    cmd.Parameters.AddWithValue("@pass", user.Password);
-                    cmd.Parameters.AddWithValue("@role", user.Role);
-                    cmd.Parameters.AddWithValue("@fullname", user.FullName);
+                    cmd.Parameters.AddWithValue("@login", user.Login ?? "");
+                    cmd.Parameters.AddWithValue("@pass", user.Password ?? "");
+                    cmd.Parameters.AddWithValue("@role", user.Role ?? "");
+                    cmd.Parameters.AddWithValue("@fullname", user.FullName ?? "");
                     cmd.ExecuteNonQuery();
                 }
             }
@@ -210,12 +224,13 @@ namespace ObuviCompany
             using (NpgsqlConnection conn = db.GetConnection())
             {
                 conn.Open();
-                using (NpgsqlCommand cmd = new NpgsqlCommand("UPDATE users SET login=@login,password=@pass,role=@role,fullname=@fullname WHERE id=@id", conn))
+                using (NpgsqlCommand cmd = new NpgsqlCommand(
+                    "UPDATE users SET login=@login,password=@pass,role=@role,fullname=@fullname WHERE id=@id", conn))
                 {
-                    cmd.Parameters.AddWithValue("@login", user.UserName);
-                    cmd.Parameters.AddWithValue("@pass", user.Password);
-                    cmd.Parameters.AddWithValue("@role", user.Role);
-                    cmd.Parameters.AddWithValue("@fullname", user.FullName);
+                    cmd.Parameters.AddWithValue("@login", user.Login ?? "");
+                    cmd.Parameters.AddWithValue("@pass", user.Password ?? "");
+                    cmd.Parameters.AddWithValue("@role", user.Role ?? "");
+                    cmd.Parameters.AddWithValue("@fullname", user.FullName ?? "");
                     cmd.Parameters.AddWithValue("@id", user.Id);
                     cmd.ExecuteNonQuery();
                 }
@@ -252,22 +267,30 @@ namespace ObuviCompany
                     {
                         while (reader.Read())
                         {
-                            list.Add(new Product
+                            try
                             {
-                                Id = Convert.ToInt32(reader["id"]),
-                                SKU = reader["sku"].ToString(),
-                                Name = reader["name"].ToString(),
-                                Category = reader["category"].ToString(),
-                                Description = reader["description"].ToString(),
-                                Manufacturer = reader["manufacturer"].ToString(),
-                                Supplier = reader["supplier"].ToString(),
-                                Price = Convert.ToDecimal(reader["price"]),
-                                Unit = reader["unit"].ToString(),
-                                Quantity = Convert.ToInt32(reader["quantity"]),
-                                Discount = Convert.ToInt32(reader["discount"]),
-                                ImagePath = reader["image_path"].ToString()
-                            });
+                                list.Add(new Product
+                                {
+                                    Id = reader["id"] != DBNull.Value ? Convert.ToInt32(reader["id"]) : 0,
+                                    SKU = reader["sku"] != DBNull.Value ? reader["sku"].ToString() : "",
+                                    Name = reader["name"] != DBNull.Value ? reader["name"].ToString() : "",
+                                    Category = reader["category"] != DBNull.Value ? reader["category"].ToString() : "",
+                                    Description = reader["description"] != DBNull.Value ? reader["description"].ToString() : "",
+                                    Manufacturer = reader["manufacturer"] != DBNull.Value ? reader["manufacturer"].ToString() : "",
+                                    Supplier = reader["supplier"] != DBNull.Value ? reader["supplier"].ToString() : "",
+                                    Price = reader["price"] != DBNull.Value ? Convert.ToDecimal(reader["price"]) : 0m,
+                                    Unit = reader["unit"] != DBNull.Value ? reader["unit"].ToString() : "",
+                                    Quantity = reader["quantity"] != DBNull.Value ? Convert.ToInt32(reader["quantity"]) : 0,
+                                    Discount = reader["discount"] != DBNull.Value ? Convert.ToInt32(reader["discount"]) : 0,
+                                    ImagePath = reader["image_path"] != DBNull.Value ? reader["image_path"].ToString() : ""
+                                });
+                            }
+                            catch (Exception ex)
+                            {
+                                MessageBox.Show($"Ошибка при чтении товара: {ex.Message}");
+                            }
                         }
+
                     }
                 }
             }
@@ -396,6 +419,7 @@ namespace ObuviCompany
         public List<Order> GetAllOrders()
         {
             var list = new List<Order>();
+
             using (NpgsqlConnection conn = db.GetConnection())
             {
                 conn.Open();
@@ -407,20 +431,23 @@ namespace ObuviCompany
                         {
                             list.Add(new Order
                             {
-                                Id = Convert.ToInt32(reader["id"]),
-                                OrderDate = Convert.ToDateTime(reader["order_date"]),
-                                DeliveryDate = Convert.ToDateTime(reader["delivery_date"]),
-                                PickupPointId = Convert.ToInt32(reader["pickup_point_id"]),
-                                ClientName = reader["user_fullname"].ToString(),
-                                Code = reader["pickup_code"].ToString(),
-                                Status = reader["status"].ToString()
+                                Id = reader["id"] != DBNull.Value ? Convert.ToInt32(reader["id"]) : 0,
+                                OrderDate = reader["order_date"] != DBNull.Value ? Convert.ToDateTime(reader["order_date"]) : DateTime.MinValue,
+                                DeliveryDate = reader["delivery_date"] != DBNull.Value ? Convert.ToDateTime(reader["delivery_date"]) : DateTime.MinValue,
+                                PickupPointId = reader["pickup_point_id"] != DBNull.Value ? Convert.ToInt32(reader["pickup_point_id"]) : 0,
+                                ClientName = reader["user_fullname"] != DBNull.Value ? reader["user_fullname"].ToString() : "",
+                                Code = reader["pickup_code"] != DBNull.Value ? reader["pickup_code"].ToString() : "",
+                                Status = reader["status"] != DBNull.Value ? reader["status"].ToString() : ""
                             });
                         }
                     }
                 }
             }
+
             return list;
         }
+
+
 
         public void CreateOrder(Order order)
         {

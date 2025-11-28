@@ -1,5 +1,83 @@
-﻿postgres=# \c obuvstor_db
+﻿Host=172.20.10.3;Database=obuvstor_db;Username=postgres;Password=;"
+
+postgres=# \c obuvstor_db 
 You are now connected to database "obuvstor_db" as user "postgres".
+obuvstor_db=# \dt*
+             List of relations
+ Schema |     Name      | Type  |  Owner   
+--------+---------------+-------+----------
+ public | order_items   | table | postgres
+ public | orders        | table | postgres
+ public | pickup_points | table | postgres
+ public | products      | table | postgres
+ public | users         | table | postgres
+(5 rows)
+
+obuvstor_db=# \d order_items
+                                      Table "public.order_items"
+   Column    |         Type          | Collation | Nullable |                 Default                 
+-------------+-----------------------+-----------+----------+-----------------------------------------
+ id          | integer               |           | not null | nextval('order_items_id_seq'::regclass)
+ order_id    | integer               |           |          | 
+ product_sku | character varying(20) |           |          | 
+ quantity    | integer               |           |          | 
+Indexes:
+    "order_items_pkey" PRIMARY KEY, btree (id)
+Foreign-key constraints:
+    "order_items_order_id_fkey" FOREIGN KEY (order_id) REFERENCES orders(id) ON DELETE CASCADE
+    "order_items_product_sku_fkey" FOREIGN KEY (product_sku) REFERENCES products(sku)
+
+obuvstor_db=# SELECT * FROM order_items LIMIT 1;
+ id | order_id | product_sku | quantity                                                                                                           
+----+----------+-------------+----------                                                                                                          
+ 21 |        1 | А112Т4      |        2                                                                                                           
+(1 row)                                                                                                                                           
+                                                                                                                                                  
+obuvstor_db=# \d orders
+                           Table "public.orders"                                                                                                  
+     Column      |          Type          | Collation | Nullable | Default                                                                        
+-----------------+------------------------+-----------+----------+---------                                                                       
+ id              | integer                |           | not null |                                                                                
+ user_fullname   | character varying(200) |           |          |                                                                                
+ pickup_point_id | integer                |           |          | 
+ pickup_code     | character varying(20)  |           |          | 
+ status          | character varying(50)  |           |          | 
+ order_date      | date                   |           |          | 
+ delivery_date   | date                   |           |          | 
+ total           | numeric(12,2)          |           |          | 0
+Indexes:
+    "orders_pkey" PRIMARY KEY, btree (id)
+Foreign-key constraints:
+    "orders_pickup_point_id_fkey" FOREIGN KEY (pickup_point_id) REFERENCES pickup_points(id)
+Referenced by:
+    TABLE "order_items" CONSTRAINT "order_items_order_id_fkey" FOREIGN KEY (order_id) REFERENCES orders(id) ON DELETE CASCADE
+
+obuvstor_db=# SELECT * FROM orders LIMIT 1;
+ id |       user_fullname       | pickup_point_id | pickup_code |  status  | order_date | delivery_date | total 
+----+---------------------------+-----------------+-------------+----------+------------+---------------+-------
+  1 | Степанов Михаил Артёмович |               1 | 901         | Завершен | 2025-02-27 | 2025-04-20    |  0.00
+(1 row)
+
+obuvstor_db=# \d pickup_points
+                                      Table "public.pickup_points"
+   Column    |         Type          | Collation | Nullable |                  Default                  
+-------------+-----------------------+-----------+----------+-------------------------------------------
+ id          | integer               |           | not null | nextval('pickup_points_id_seq'::regclass)
+ postal_code | character varying(10) |           |          | 
+ address     | text                  |           |          | 
+Indexes:
+    "pickup_points_pkey" PRIMARY KEY, btree (id)
+Referenced by:
+    TABLE "orders" CONSTRAINT "orders_pickup_point_id_fkey" FOREIGN KEY (pickup_point_id) REFERENCES pickup_points(id)
+
+obuvstor_db=# SELECT * FROM pickup_points LIMIT 1;
+ id | postal_code |           address           
+----+-------------+-----------------------------
+  1 | 420151      | г. Лесной, ул. Вишневая, 32
+(1 row)
+
+obuvstor_db=# \d pr
+Did not find any relation named "pr".
 obuvstor_db=# \d products
                                        Table "public.products"
     Column    |          Type          | Collation | Nullable |               Default                
@@ -22,6 +100,12 @@ Indexes:
 Referenced by:
     TABLE "order_items" CONSTRAINT "order_items_product_sku_fkey" FOREIGN KEY (product_sku) REFERENCES products(sku)
 
+obuvstor_db=# SELECT * FROM products LIMIT 1;    
+ id |  sku   |  name   | unit |  price  | supplier | manufacturer |   category    | discount | quantity |            description            | image_path 
+----+--------+---------+------+---------+----------+--------------+---------------+----------+----------+-----------------------------------+------------
+  1 | А112Т4 | Ботинки | шт.  | 4990.00 | Kari     | Kari         | Женская обувь |        3 |        6 | Женские Ботинки демисезонные kari | 1.jpg
+
+
 obuvstor_db=# \d users
                                      Table "public.users"
   Column  |          Type          | Collation | Nullable |              Default              
@@ -35,51 +119,9 @@ Indexes:
     "users_pkey" PRIMARY KEY, btree (id)
     "users_login_key" UNIQUE CONSTRAINT, btree (login)
 
-obuvstor_db=# \d pickup_points
-                                      Table "public.pickup_points"
-   Column    |         Type          | Collation | Nullable |                  Default                  
--------------+-----------------------+-----------+----------+-------------------------------------------
- id          | integer               |           | not null | nextval('pickup_points_id_seq'::regclass)
- postal_code | character varying(10) |           |          | 
- address     | text                  |           |          | 
-Indexes:
-    "pickup_points_pkey" PRIMARY KEY, btree (id)
-Referenced by:
-    TABLE "orders" CONSTRAINT "orders_pickup_point_id_fkey" FOREIGN KEY (pickup_point_id) REFERENCES pickup_points(id)
-
-obuvstor_db=# \dt
-             List of relations
- Schema |     Name      | Type  |  Owner   
---------+---------------+-------+----------
- public | order_items   | table | postgres
- public | orders        | table | postgres
- public | pickup_points | table | postgres
- public | products      | table | postgres
- public | users         | table | postgres
-(5 rows)
-
-obuvstor_db=# \d orders
-                           Table "public.orders"
-     Column      |          Type          | Collation | Nullable | Default 
------------------+------------------------+-----------+----------+---------
- id              | integer                |           | not null | 
- user_fullname   | character varying(200) |           |          | 
- pickup_point_id | integer                |           |          | 
- pickup_code     | character varying(20)  |           |          | 
- status          | character varying(50)  |           |          | 
- order_date      | date                   |           |          | 
- delivery_date   | date                   |           |          | 
- total           | numeric(12,2)          |           |          | 0
-Indexes:
-    "orders_pkey" PRIMARY KEY, btree (id)
-Foreign-key constraints:
-    "orders_pickup_point_id_fkey" FOREIGN KEY (pickup_point_id) REFERENCES pickup_points(id)
-Referenced by:
-    TABLE "order_items" CONSTRAINT "order_items_order_id_fkey" FOREIGN KEY (order_id) REFERENCES orders(id) ON DELETE CASCADE
-
-obuvstor_db=# \d orders_pkey 
-      Index "public.orders_pkey"
- Column |  Type   | Key? | Definition 
---------+---------+------+------------
- id     | integer | yes  | id
-primary key, btree, for table "public.orders
+obuvstor_db=# SELECT * FROM users LIMIT 1;
+ id |     role      |           fullname            |       login       | password 
+----+---------------+-------------------------------+-------------------+----------
+  1 | Администратор | Никифорова Весения Николаевна | 94d5ous@gmail.com | uzWC67
+(1 row)
+obuvstor_db=# 

@@ -106,6 +106,9 @@ namespace ObuviCompany
         // Загружает и отображает продукты на FlowLayoutPanel
         private void LoadProducts()
         {
+            if (flowLayoutProducts == null)
+                return; // контрол отсутствует, не падаем
+
             flowLayoutProducts.Controls.Clear();
 
             var products = productRepository.GetAllProducts() ?? new List<Product>();
@@ -116,6 +119,8 @@ namespace ObuviCompany
                 flowLayoutProducts.Controls.Add(productControl);
             }
         }
+
+
 
         // Загружает заказы текущего пользователя (фильтрация по user_fullname)
         private void LoadOrders()

@@ -1,0 +1,259 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\obuvstor_app\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|solutionrelative:obuvstor_app\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|solutionrelative:obuvstor_app\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|c:\\users\\user\\source\\repos\\obuvstor_app\\obuvstor_app\\adminform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|solutionrelative:obuvstor_app\\adminform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\productsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|solutionrelative:obuvstor_app\\productsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|c:\\users\\user\\source\\repos\\obuvstor_app\\obuvstor_app\\productsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|solutionrelative:obuvstor_app\\productsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|solutionrelative:obuvstor_app\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|solutionrelative:obuvstor_app\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|solutionrelative:obuvstor_app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\db.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|solutionrelative:obuvstor_app\\db.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\productitemcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|solutionrelative:obuvstor_app\\productitemcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\productitemcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|solutionrelative:obuvstor_app\\productitemcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\productsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|solutionrelative:obuvstor_app\\productsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{CB07807F-2455-4605-94C4-20F9BBFC465E}|obuvstor_app\\obuvstor_app.csproj|solutionrelative:obuvstor_app\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\AdminForm.Designer.cs",
+              "RelativeDocumentMoniker": "obuvstor_app\\AdminForm.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\AdminForm.Designer.cs",
+              "RelativeToolTip": "obuvstor_app\\AdminForm.Designer.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAIwKYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T18:35:51.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\ProductsForm.cs",
+              "RelativeDocumentMoniker": "obuvstor_app\\ProductsForm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\ProductsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "obuvstor_app\\ProductsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T18:53:59.697Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\AdminForm.cs",
+              "RelativeDocumentMoniker": "obuvstor_app\\AdminForm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\AdminForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "RelativeToolTip": "obuvstor_app\\AdminForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T14:37:05.189Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductsForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\ProductsForm.cs",
+              "RelativeDocumentMoniker": "obuvstor_app\\ProductsForm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\ProductsForm.cs",
+              "RelativeToolTip": "obuvstor_app\\ProductsForm.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAuwHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T14:39:13.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Models.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\Models.cs",
+              "RelativeDocumentMoniker": "obuvstor_app\\Models.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\Models.cs",
+              "RelativeToolTip": "obuvstor_app\\Models.cs",
+              "ViewState": "AgIAABgBAAAAAAAAAAAowCABAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T14:57:30.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\AdminForm.cs",
+              "RelativeDocumentMoniker": "obuvstor_app\\AdminForm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\AdminForm.cs*",
+              "RelativeToolTip": "obuvstor_app\\AdminForm.cs*",
+              "ViewState": "AgIAALIBAAAAAAAAAAAiwMMBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T14:37:09.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "db.txt",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\db.txt",
+              "RelativeDocumentMoniker": "obuvstor_app\\db.txt",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\db.txt",
+              "RelativeToolTip": "obuvstor_app\\db.txt",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAmwHwAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-28T18:00:26.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\Program.cs",
+              "RelativeDocumentMoniker": "obuvstor_app\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\Program.cs",
+              "RelativeToolTip": "obuvstor_app\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAowCgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T17:56:03.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\LoginForm.cs",
+              "RelativeDocumentMoniker": "obuvstor_app\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\LoginForm.cs",
+              "RelativeToolTip": "obuvstor_app\\LoginForm.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAcwDYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T15:08:02.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductItemControl.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\ProductItemControl.cs",
+              "RelativeDocumentMoniker": "obuvstor_app\\ProductItemControl.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\ProductItemControl.cs",
+              "RelativeToolTip": "obuvstor_app\\ProductItemControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0BAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T18:05:52.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductItemControl.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\ProductItemControl.cs",
+              "RelativeDocumentMoniker": "obuvstor_app\\ProductItemControl.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\ProductItemControl.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "obuvstor_app\\ProductItemControl.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T18:18:59.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAB0XAAAAAAAAAAAcwCoXAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-11-28T18:25:13.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductsForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\ProductsForm.Designer.cs",
+              "RelativeDocumentMoniker": "obuvstor_app\\ProductsForm.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\ProductsForm.Designer.cs",
+              "RelativeToolTip": "obuvstor_app\\ProductsForm.Designer.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAArwJQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T14:51:57.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "obuvstor_app\\Properties\\Resources.resx",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\obuvstor_app\\obuvstor_app\\Properties\\Resources.resx",
+              "RelativeToolTip": "obuvstor_app\\Properties\\Resources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-28T17:52:31.248Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
