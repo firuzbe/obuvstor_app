@@ -1,0 +1,85 @@
+﻿postgres=# \c obuvstor_db
+You are now connected to database "obuvstor_db" as user "postgres".
+obuvstor_db=# \d products
+                                       Table "public.products"
+    Column    |          Type          | Collation | Nullable |               Default                
+--------------+------------------------+-----------+----------+--------------------------------------
+ id           | integer                |           | not null | nextval('products_id_seq'::regclass)
+ sku          | character varying(20)  |           | not null | 
+ name         | character varying(200) |           |          | 
+ unit         | character varying(10)  |           |          | 
+ price        | numeric(10,2)          |           |          | 
+ supplier     | character varying(200) |           |          | 
+ manufacturer | character varying(200) |           |          | 
+ category     | character varying(200) |           |          | 
+ discount     | integer                |           |          | 
+ quantity     | integer                |           |          | 
+ description  | text                   |           |          | 
+ image_path   | character varying(200) |           |          | 
+Indexes:
+    "products_pkey" PRIMARY KEY, btree (id)
+    "products_sku_key" UNIQUE CONSTRAINT, btree (sku)
+Referenced by:
+    TABLE "order_items" CONSTRAINT "order_items_product_sku_fkey" FOREIGN KEY (product_sku) REFERENCES products(sku)
+
+obuvstor_db=# \d users
+                                     Table "public.users"
+  Column  |          Type          | Collation | Nullable |              Default              
+----------+------------------------+-----------+----------+-----------------------------------
+ id       | integer                |           | not null | nextval('users_id_seq'::regclass)
+ role     | character varying(50)  |           | not null | 
+ fullname | character varying(200) |           | not null | 
+ login    | character varying(200) |           | not null | 
+ password | character varying(100) |           | not null | 
+Indexes:
+    "users_pkey" PRIMARY KEY, btree (id)
+    "users_login_key" UNIQUE CONSTRAINT, btree (login)
+
+obuvstor_db=# \d pickup_points
+                                      Table "public.pickup_points"
+   Column    |         Type          | Collation | Nullable |                  Default                  
+-------------+-----------------------+-----------+----------+-------------------------------------------
+ id          | integer               |           | not null | nextval('pickup_points_id_seq'::regclass)
+ postal_code | character varying(10) |           |          | 
+ address     | text                  |           |          | 
+Indexes:
+    "pickup_points_pkey" PRIMARY KEY, btree (id)
+Referenced by:
+    TABLE "orders" CONSTRAINT "orders_pickup_point_id_fkey" FOREIGN KEY (pickup_point_id) REFERENCES pickup_points(id)
+
+obuvstor_db=# \dt
+             List of relations
+ Schema |     Name      | Type  |  Owner   
+--------+---------------+-------+----------
+ public | order_items   | table | postgres
+ public | orders        | table | postgres
+ public | pickup_points | table | postgres
+ public | products      | table | postgres
+ public | users         | table | postgres
+(5 rows)
+
+obuvstor_db=# \d orders
+                           Table "public.orders"
+     Column      |          Type          | Collation | Nullable | Default 
+-----------------+------------------------+-----------+----------+---------
+ id              | integer                |           | not null | 
+ user_fullname   | character varying(200) |           |          | 
+ pickup_point_id | integer                |           |          | 
+ pickup_code     | character varying(20)  |           |          | 
+ status          | character varying(50)  |           |          | 
+ order_date      | date                   |           |          | 
+ delivery_date   | date                   |           |          | 
+ total           | numeric(12,2)          |           |          | 0
+Indexes:
+    "orders_pkey" PRIMARY KEY, btree (id)
+Foreign-key constraints:
+    "orders_pickup_point_id_fkey" FOREIGN KEY (pickup_point_id) REFERENCES pickup_points(id)
+Referenced by:
+    TABLE "order_items" CONSTRAINT "order_items_order_id_fkey" FOREIGN KEY (order_id) REFERENCES orders(id) ON DELETE CASCADE
+
+obuvstor_db=# \d orders_pkey 
+      Index "public.orders_pkey"
+ Column |  Type   | Key? | Definition 
+--------+---------+------+------------
+ id     | integer | yes  | id
+primary key, btree, for table "public.orders
